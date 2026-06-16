@@ -10,7 +10,7 @@ import './Paginas.css'
 
 DataTable.use(DT)
 
-const url='http://192.168.1.2:3002/api/'
+const url='http://api_ktx.redcusconorte.gob.pe/api/'
 
 export const Inicio = () => {
     const [kit, setKit]=useState([])

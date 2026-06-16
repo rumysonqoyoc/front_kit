@@ -7,7 +7,7 @@ import axios from 'axios'
 import { useState, useEffect } from 'react'
 
 export const Por_programa = () => {
-  const url='http://192.168.1.2:3002/api/';
+  const url='http://api_ktx.redcusconorte.gob.pe/api/';
 
   const [programas, setProgramas]=useState([])
   const [cod_prg, setCod_prg]=useState([])

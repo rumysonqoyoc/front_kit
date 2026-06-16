@@ -7,7 +7,7 @@ import axios from 'axios'
 import { useState, useEffect } from 'react'
 
 export const Por_clasificador = () => {
-  const url='http://192.168.1.2:3002/api/';
+  const url='http://api_ktx.redcusconorte.gob.pe/api/';
 
   const [clasif, setClasif]=useState([])
   const [cod_clf, setCod_clf]=useState([])

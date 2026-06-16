@@ -8,7 +8,7 @@ import { useState, useEffect } from 'react'
 import { width } from '@fortawesome/free-brands-svg-icons/fa11ty';
 
 export const Por_sub_producto = () => {
-  const url='http://192.168.1.2:3002/api/';
+  const url='http://api_ktx.redcusconorte.gob.pe/api/';
 
   const [programas, setProgramas]=useState([])
   const [productos, setProductos]=useState([])
